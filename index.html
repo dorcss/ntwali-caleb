@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Happy 1st Birthday Caleb</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        /* Floating balloons */
+        .balloon {
+            position: absolute;
+            width: 30px;
+            height: 40px;
+            background: pink;
+            border-radius: 50%;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh);
+            }
+
+            100% {
+                transform: translateY(-10vh);
+            }
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-top: 30px;
+            color: #444;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+        }
+
+        .section {
+            margin: 30px auto;
+            width: 90%;
+            max-width: 800px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #ff7aa2;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff4f86;
+        }
+
+        footer {
+            margin: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Balloons -->
+    <div class="balloon" style="left:10%; background:#ff7aa2;"></div>
+    <div class="balloon" style="left:30%; background:#ffd166;"></div>
+    <div class="balloon" style="left:60%; background:#06d6a0;"></div>
+    <div class="balloon" style="left:80%; background:#118ab2;"></div>
+
+    <h1>🎉 Happy 1st Birthday Caleb 🎉</h1>
+    <p class="subtitle">Our little prince turns ONE today 💙</p>
+
+    <!-- Music -->
+    <audio id="song" src="Caleb.MP4"></audio>
+    <button onclick="document.getElementById('song').play()">▶ Play Caleb’s Special Song</button>
+
+    <!-- Gallery -->
+    <div class="section card">
+        <h2>📸 Memories of Our Baby Boy</h2>
+        <div class="gallery">
+            <img src="a.jpeg">
+            <img src="b.PNG">
+        </div>
+    </div>
+
+    <!-- Parents Message -->
+    <div class="section card">
+        <h2>💙 Message from Mom & Dad</h2>
+        <p>
+            Dear son,
+            We love you beyond words. Lord knew we needed you. You are the most perfect baby ever, you are so strong so
+            handsome and so special to us. You came at perfect timing and we want you to always know and feel Dad and
+            mom love for you. We loved you ever since we known that you were in mom’s belly so we’re so happy to take on
+            this new journey as being your parents . We promise to never let you down son we’ll always be here for you.
+            You'll never ever want for anything as long as we are here. Our heart beats for you.
+            We can't wait
+            to teach you, guide you, lead you, and to continue protecting you. We will always be your sheild. We will
+            never give up loving you no matter what. Thank you for making us your parents and giving us reason to smile
+
+            We love you baby Caleb Ntwali💙
+        </p>
+    </div>
+
+    <!-- Wishes -->
+    <div class="section card">
+        <h2>🌟 Wishes for Your Future</h2>
+        <p>
+            May your life always be filled with happiness, good health, protection, and endless blessings.
+            May you grow into a strong, kind, and great man who shines wherever he goes.
+        </p>
+    </div>
+
+    <footer>
+        Made with endless love for Caleb 💙 <br>
+        © All rights reserved — PrintedLove_mag
+    </footer>
+
+    <script>
+        // try autoplay on first tap (browser allowed)
+        document.body.addEventListener("click", function () {
+            document.getElementById("song").play();
+        }, { once: true });
+    </script>
+
+</body>
+
+</html>
